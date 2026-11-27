@@ -1,0 +1,90 @@
+[
+  {
+    "customerId": "CUS1001",
+    "name": "Aarav Kumar",
+    "email": "aarav@example.com",
+    "accountId": "AC100001",
+    "bankName": "Chennai National Bank",
+    "Current_Balance": 2236
+  },
+  {
+    "customerId": "CUS1002",
+    "name": "Diya Sharma",
+    "email": "diya@example.com",
+    "accountId": "AC100002",
+    "bankName": "South City Bank",
+    "Current_Balance": 36
+  },
+  {
+    "customerId": "CUS1003",
+    "name": "Arjun Raj",
+    "email": "arjun@example.com",
+    "accountId": "AC100003",
+    "bankName": "Chennai National Bank",
+    "Current_Balance": 865
+  },
+  {
+    "customerId": "CUS1004",
+    "name": "Meera Iyer",
+    "email": "meera@example.com",
+    "accountId": "AC100004",
+    "bankName": "Unity Commercial Bank",
+    "Current_Balance": 12000
+  },
+  {
+    "customerId": "CUS1005",
+    "name": "Ishaan Patel",
+    "email": "ishaan@example.com",
+    "accountId": "AC100005",
+    "bankName": "South City Bank",
+    "Current_Balance": 1532
+  },
+  {
+    "customerId": "CUS1006",
+    "name": "Ananya Reddy",
+    "email": "ananya@example.com",
+    "accountId": "AC100006",
+    "bankName": "Unity Commercial Bank",
+    "Current_Balance": 66000
+  },
+  {
+    "customerId": "CUS1007",
+    "name": "Kabir Nair",
+    "email": "kabir@example.com",
+    "accountId": "AC100007",
+    "bankName": "Chennai National Bank",
+    "Current_Balance": 15000
+  },
+  {
+    "customerId": "CUS1008",
+    "name": "Saanvi Menon",
+    "email": "saanvi@example.com",
+    "accountId": "AC100008",
+    "bankName": "South City Bank",
+    "Current_Balance": 0
+  },
+  {
+    "customerId": "CUS1009",
+    "name": "Rohan Das",
+    "email": "rohan@example.com",
+    "accountId": "AC100009",
+    "bankName": "Unity Commercial Bank",
+    "Current_Balance": 17
+  },
+  {
+    "customerId": "CUS1010",
+    "name": "Kavya Srinivasan",
+    "email": "kavya@example.com",
+    "accountId": "AC100010",
+    "bankName": "Chennai National Bank",
+    "Current_Balance": 6000
+  },
+  {
+    "customerId": "CUS1011",
+    "name": "Rahul Kumar",
+    "email": "rahul@example.com",
+    "accountId": "AC100011",
+    "bankName": "Chennai National Bank",
+    "Current_Balance": 0
+  }
+]
